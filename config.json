@@ -1,0 +1,6 @@
+{
+  "min_hold_ms": 30,
+  "min_repeat_ms": 60,
+  "release_gap_ms": 15,
+  "max_polyphony": 6
+}
